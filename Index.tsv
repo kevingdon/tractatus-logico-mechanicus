@@ -1,0 +1,527 @@
+TLP	upstream_stage	upstream_kind	topics	companion_module	theorem	scope
+1	1	def	world,fact			No separate treatment
+1.1	1	def	world,fact,object			No separate treatment
+1.11	1	conseq	world,fact			No separate treatment
+1.12	1	conseq	world,fact			No separate treatment
+1.13	1	def	world,fact,logical_space			No separate treatment
+1.2	1	conseq	world,fact			No separate treatment
+1.21	1	claim	fact,independence			No separate treatment
+2	1	def	fact,atomic_fact			No separate treatment
+2.01	1	def	atomic_fact,object			No separate treatment
+2.011	1	claim	object,atomic_fact			No separate treatment
+2.012	1	conseq	object,atomic_fact,form			No separate treatment
+2.0121	out	elucid	object,atomic_fact			No separate treatment
+2.0122	out	elucid	object,atomic_fact			No separate treatment
+2.0123	1	claim	object,form			No separate treatment
+2.01231	basis	claim	object,internal_property			No separate treatment
+2.0124	1	conseq	object,atomic_fact			No separate treatment
+2.013	out	elucid	object,logical_space			No separate treatment
+2.0131	out	elucid	object,form			No separate treatment
+2.014	1	claim	object,atomic_fact			No separate treatment
+2.0141	1	def	object,form			No separate treatment
+2.02	basis	claim	object			No separate treatment
+2.0201	out	claim	complex,analysis			No separate treatment
+2.021	out	claim	object,substance			No separate treatment
+2.0211	out	claim	substance,sense,truth			No separate treatment
+2.0212	out	conseq	substance,picture			No separate treatment
+2.022	basis	claim	world,form			No separate treatment
+2.023	1	claim	form,object			No separate treatment
+2.0231	basis	claim	substance,form			No separate treatment
+2.0232	out	elucid	object			No separate treatment
+2.0233	1	claim	object,form,identity			No separate treatment
+2.02331	out	elucid	object,identity			No separate treatment
+2.024	out	def	substance			No separate treatment
+2.025	out	claim	substance,form			No separate treatment
+2.0251	basis	claim	form,object			No separate treatment
+2.026	1	conseq	object,form			No separate treatment
+2.027	basis	claim	object,substance			No separate treatment
+2.0271	basis	claim	object,configuration			No separate treatment
+2.0272	1	def	configuration,atomic_fact			No separate treatment
+2.03	out	elucid	atomic_fact,object			No separate treatment
+2.031	1	conseq	atomic_fact,object,structure			No separate treatment
+2.032	1	def	structure,atomic_fact			No separate treatment
+2.033	1	def	form,structure			No separate treatment
+2.034	1	def	structure,fact,atomic_fact			No separate treatment
+2.04	1	def	world,atomic_fact			No separate treatment
+2.05	1	conseq	world,atomic_fact			No separate treatment
+2.06	1	def	reality,atomic_fact			No separate treatment
+2.061	1	claim	atomic_fact,independence			No separate treatment
+2.062	1	conseq	atomic_fact,independence			No separate treatment
+2.063	1	conseq	world,reality			No separate treatment
+2.1	out	elucid	picture,fact			No separate treatment
+2.11	3	conseq	picture,logical_space,atomic_fact			No separate treatment
+2.12	3	def	picture,reality			No separate treatment
+2.13	3	conseq	picture,picture_element,object			No separate treatment
+2.131	3	conseq	picture_element,object			No separate treatment
+2.14	3	def	picture,picture_element			No separate treatment
+2.141	basis	claim	picture,fact			No separate treatment
+2.15	3	def	structure,form_of_representation			No separate treatment
+2.151	3	def	form_of_representation			No separate treatment
+2.1511	out	elucid	picture,reality			No separate treatment
+2.1512	out	elucid	picture,reality			No separate treatment
+2.15121	out	elucid	picture			No separate treatment
+2.1513	3	def	picture,representing_relation			No separate treatment
+2.1514	3	def	representing_relation			No separate treatment
+2.1515	out	elucid	representing_relation			No separate treatment
+2.16	3	conseq	picture			No separate treatment
+2.161	3	conseq	picture			No separate treatment
+2.17	3	conseq	form_of_representation,picture			No separate treatment
+2.171	3	conseq	picture,form_of_representation			No separate treatment
+2.172	basis	claim	form_of_representation	Showing	occurrence_not_semantic	Syntactic occurrence cannot be recovered from truth conditions. A proxy for showing.
+2.173	3	conseq	picture,truth			No separate treatment
+2.174	basis	claim	picture,form_of_representation	Showing	occurrence_not_semantic	Syntactic occurrence cannot be recovered from truth conditions. A proxy for showing.
+2.18	3	conseq	logical_form,picture,reality			No separate treatment
+2.181	3	def	logical_form,picture			No separate treatment
+2.182	3	conseq	logical_form,picture			No separate treatment
+2.19	3	conseq	logical_form,picture,world			No separate treatment
+2.2	3	conseq	logical_form,picture			No separate treatment
+2.201	1	def	picture,atomic_fact			No separate treatment
+2.202	1	def	picture,situation,logical_space			No separate treatment
+2.203	1	claim	picture,situation			No separate treatment
+2.21	1	conseq	picture,truth			No separate treatment
+2.22	basis	claim	picture,sense,truth			No separate treatment
+2.221	1	def	sense,picture			No separate treatment
+2.222	1	def	truth,sense,reality			No separate treatment
+2.223	1	conseq	truth,picture			No separate treatment
+2.224	1	conseq	truth,picture			No separate treatment
+2.225	1	conseq	truth,picture			No separate treatment
+3	3	def	thought,picture,fact			No separate treatment
+3.001	out	def	atomic_fact,thought			No separate treatment
+3.01	3	conseq	thought,truth,world			No separate treatment
+3.02	3	conseq	thought,situation			No separate treatment
+3.03	3	conseq	thought,logic			No separate treatment
+3.031	out	elucid	logic			No separate treatment
+3.032	out	elucid	logic,language			No separate treatment
+3.0321	out	elucid	logic			No separate treatment
+3.04	3	def	thought,truth			No separate treatment
+3.05	3	conseq	thought,truth			No separate treatment
+3.1	out	claim	proposition,thought			No separate treatment
+3.11	basis	claim	propositional_sign,situation,sense			No separate treatment
+3.12	3	def	propositional_sign,proposition			No separate treatment
+3.13	basis	claim	proposition,sense			No separate treatment
+3.14	3	def	propositional_sign,fact			No separate treatment
+3.141	basis	claim	proposition			No separate treatment
+3.142	3	conseq	fact,sense,name			No separate treatment
+3.143	out	elucid	propositional_sign,fact			No separate treatment
+3.1431	out	elucid	propositional_sign			No separate treatment
+3.1432	3	conseq	propositional_sign,name			No separate treatment
+3.144	basis	claim	situation,name,proposition			No separate treatment
+3.2	3	conseq	thought,proposition,object,simple_sign			No separate treatment
+3.201	3	def	simple_sign,analysis			No separate treatment
+3.202	3	def	name,simple_sign			No separate treatment
+3.203	3	def	name,object,meaning			No separate treatment
+3.21	3	conseq	name,configuration,situation			No separate treatment
+3.22	3	def	name,object			No separate treatment
+3.221	basis	claim	object,name,proposition			No separate treatment
+3.23	out	claim	simple_sign,sense			No separate treatment
+3.24	out	claim	complex,analysis,proposition			No separate treatment
+3.25	out	claim	analysis,proposition			No separate treatment
+3.251	basis	claim	proposition			No separate treatment
+3.26	basis	claim	name			No separate treatment
+3.261	out	claim	name,definition			No separate treatment
+3.262	basis	claim	sign			No separate treatment
+3.263	out	elucid	name,meaning			No separate treatment
+3.3	basis	claim	proposition,sense,name,meaning			No separate treatment
+3.31	3	def	expression,proposition,sense			No separate treatment
+3.311	basis	claim	expression,proposition			No separate treatment
+3.312	basis	conseq	expression,propositional_variable			No separate treatment
+3.313	3	def	expression,propositional_variable			No separate treatment
+3.314	basis	claim	expression,propositional_variable			No separate treatment
+3.315	basis	claim	propositional_variable,logical_form			No separate treatment
+3.316	basis	claim	propositional_variable			No separate treatment
+3.317	basis	claim	propositional_variable,symbol			No separate treatment
+3.318	3	conseq	proposition,expression			No separate treatment
+3.32	3	def	sign,symbol			No separate treatment
+3.321	3	conseq	sign,symbol			No separate treatment
+3.322	basis	claim	sign,symbol	Syntax	ambiguity	The same token has different sorts under alternative assignments.
+3.323	out	elucid	sign,symbol	Syntax	ambiguity	The same token has different sorts under alternative assignments.
+3.324	out	elucid	symbol			No separate treatment
+3.325	basis	claim	logical_syntax			No separate treatment
+3.326	basis	claim	sign,symbol	Syntax	ambiguity	The same token has different sorts under alternative assignments.
+3.327	basis	claim	sign,logical_form,logical_syntax			No separate treatment
+3.328	basis	claim	sign,meaning			No separate treatment
+3.33	basis	claim	logical_syntax,meaning	Syntax	self_application	Simple finite types exclude direct self-application. Quotation is outside the grammar.
+3.331	out	elucid	logical_syntax			No separate treatment
+3.332	basis	claim	proposition,self_reference	Syntax	self_application	Simple finite types exclude direct self-application. Quotation is outside the grammar.
+3.333	basis	claim	function,self_reference	Syntax	self_application	Simple finite types exclude direct self-application. Quotation is outside the grammar.
+3.334	basis	claim	logical_syntax			No separate treatment
+3.34	3	def	proposition,sense			No separate treatment
+3.341	3	conseq	proposition,sense,symbol			No separate treatment
+3.3411	out	elucid	name,symbol			No separate treatment
+3.342	basis	claim	notation			No separate treatment
+3.3421	out	elucid	notation			No separate treatment
+3.343	basis	claim	definition,notation			No separate treatment
+3.344	basis	claim	symbol,logical_syntax			No separate treatment
+3.3441	out	elucid	truth_function,notation			No separate treatment
+3.3442	out	claim	complex,analysis			No separate treatment
+3.4	3	conseq	proposition,logical_place,logical_space			No separate treatment
+3.41	3	def	logical_place,propositional_sign			No separate treatment
+3.411	out	elucid	logical_place			No separate treatment
+3.42	3	conseq	proposition,logical_space			No separate treatment
+3.5	3	def	thought,propositional_sign			No separate treatment
+4	3	def	thought,proposition,sense			No separate treatment
+4.001	1	def	proposition,language			No separate treatment
+4.002	out	elucid	language			No separate treatment
+4.003	out	elucid	philosophy,nonsense	Elucidation	preserves	Remove settled questions without losing any separation of live worlds.
+4.0031	out	elucid	philosophy	Elucidation	preserves	Remove settled questions without losing any separation of live worlds.
+4.01	3	conseq	proposition,picture,reality			No separate treatment
+4.011	out	elucid	proposition,picture			No separate treatment
+4.012	out	elucid	proposition,picture			No separate treatment
+4.013	out	elucid	proposition,picture			No separate treatment
+4.014	out	elucid	picture,logical_structure			No separate treatment
+4.0141	out	elucid	picture,projection			No separate treatment
+4.015	out	elucid	picture			No separate treatment
+4.016	out	elucid	proposition,picture			No separate treatment
+4.02	out	claim	proposition,sense			No separate treatment
+4.021	out	claim	proposition,picture,sense			No separate treatment
+4.022	basis	claim	proposition,sense,truth			No separate treatment
+4.023	3	conseq	proposition,reality,description			No separate treatment
+4.024	3	conseq	proposition,sense,truth			No separate treatment
+4.025	basis	claim	language,translation			No separate treatment
+4.026	out	claim	name,meaning			No separate treatment
+4.027	basis	claim	proposition,sense			No separate treatment
+4.03	3	conseq	proposition,picture,situation			No separate treatment
+4.031	out	elucid	proposition,situation			No separate treatment
+4.0311	out	elucid	name,object,atomic_fact			No separate treatment
+4.0312	basis	claim	logical_constant,representation			No separate treatment
+4.032	basis	claim	proposition,picture			No separate treatment
+4.04	3	conseq	proposition,situation,multiplicity			No separate treatment
+4.041	basis	claim	multiplicity			No separate treatment
+4.0411	out	elucid	generality,notation,multiplicity			No separate treatment
+4.0412	out	elucid	multiplicity			No separate treatment
+4.05	basis	claim	reality,proposition			No separate treatment
+4.06	3	conseq	proposition,truth,picture			No separate treatment
+4.061	out	elucid	truth,sense			No separate treatment
+4.062	out	elucid	truth			No separate treatment
+4.0621	3	conseq	negation,sense			No separate treatment
+4.063	out	elucid	truth,sense			No separate treatment
+4.064	basis	claim	proposition,sense,assertion			No separate treatment
+4.0641	3	conseq	negation,logical_place			No separate treatment
+4.1	basis	claim	proposition,atomic_fact			No separate treatment
+4.11	out	claim	proposition,truth,natural_science			No separate treatment
+4.111	out	elucid	philosophy,natural_science			No separate treatment
+4.112	out	elucid	philosophy	Elucidation	preserves	Remove settled questions without losing any separation of live worlds.
+4.1121	out	elucid	philosophy			No separate treatment
+4.1122	out	elucid	philosophy			No separate treatment
+4.113	out	elucid	philosophy,natural_science	Elucidation	preserves	Remove settled questions without losing any separation of live worlds.
+4.114	out	elucid	philosophy	Elucidation	preserves	Remove settled questions without losing any separation of live worlds.
+4.115	out	elucid	philosophy			No separate treatment
+4.116	out	claim	thought,proposition	Elucidation	preserves	Remove settled questions without losing any separation of live worlds.
+4.12	out	claim	proposition,logical_form	Showing	occurrence_not_semantic	Syntactic occurrence cannot be recovered from truth conditions. A proxy for showing.
+4.121	out	claim	proposition,logical_form	Showing	occurrence_not_semantic	Syntactic occurrence cannot be recovered from truth conditions. A proxy for showing.
+4.1211	out	elucid	proposition,logical_form,object	Showing	occurrence_not_semantic	Syntactic occurrence cannot be recovered from truth conditions. A proxy for showing.
+4.1212	out	claim	-	Showing	occurrence_not_semantic	Syntactic occurrence cannot be recovered from truth conditions. A proxy for showing.
+4.1213	out	elucid	-	Showing	occurrence_not_semantic	Syntactic occurrence cannot be recovered from truth conditions. A proxy for showing.
+4.122	3	def	internal_property,internal_relation			No separate treatment
+4.1221	3	def	internal_property,fact			No separate treatment
+4.123	3	def	internal_property			No separate treatment
+4.124	out	claim	internal_property,proposition			No separate treatment
+4.1241	out	elucid	logical_form			No separate treatment
+4.125	3	conseq	internal_relation,proposition			No separate treatment
+4.1251	out	elucid	internal_relation			No separate treatment
+4.1252	2	def	formal_series,internal_relation	FormSeries	least	Induction requires leastness. See slack for nonunique solutions.
+4.126	out	def	formal_concept,propositional_variable			No separate treatment
+4.127	out	claim	formal_concept,propositional_variable			No separate treatment
+4.1271	out	claim	formal_concept,variable			No separate treatment
+4.1272	out	claim	formal_concept,object,variable,nonsense	Attitudes	malformed	A parse failure blocks the judgement. A design rule.
+4.12721	out	claim	formal_concept			No separate treatment
+4.1273	2	conseq	formal_series,variable,operation	FormSeries	least	Induction requires leastness. See slack for nonunique solutions.
+4.1274	out	claim	formal_concept,nonsense			No separate treatment
+4.128	out	claim	logical_form			No separate treatment
+4.2	1	def	sense,proposition,atomic_fact			No separate treatment
+4.21	1	def	elementary_proposition,atomic_fact			No separate treatment
+4.211	1	claim	elementary_proposition,independence			No separate treatment
+4.22	3	def	elementary_proposition,name			No separate treatment
+4.221	out	claim	analysis,elementary_proposition,name			No separate treatment
+4.2211	basis	claim	world,object,atomic_fact	Infinite	no_finite_universal	Every pair can be separated but one infinite conjunction is undefinable.
+4.23	3	conseq	name,elementary_proposition			No separate treatment
+4.24	3	notation	name,elementary_proposition,notation			No separate treatment
+4.241	4b	notation	identity,definition,notation			No separate treatment
+4.242	4b	conseq	identity			No separate treatment
+4.243	4b	conseq	identity,name,meaning			No separate treatment
+4.25	1	conseq	elementary_proposition,atomic_fact,truth			No separate treatment
+4.26	1	conseq	elementary_proposition,world,truth			No separate treatment
+4.27	1	conseq	atomic_fact,truth_possibility			No separate treatment
+4.28	1	conseq	truth_possibility,elementary_proposition			No separate treatment
+4.3	1	def	truth_possibility,elementary_proposition,atomic_fact			No separate treatment
+4.31	1	notation	truth_possibility,truth_table			No separate treatment
+4.4	1	def	proposition,truth_possibility			No separate treatment
+4.41	1	conseq	truth_possibility,truth_condition			No separate treatment
+4.411	out	elucid	elementary_proposition,generality			No separate treatment
+4.42	1	conseq	truth_condition,truth_possibility			No separate treatment
+4.43	1	notation	truth_condition,truth_table			No separate treatment
+4.431	basis	claim	truth_condition,proposition			No separate treatment
+4.44	1	conseq	truth_table,propositional_sign			No separate treatment
+4.441	basis	claim	truth_table,logical_object			No separate treatment
+4.442	1	notation	truth_table,propositional_sign,notation			No separate treatment
+4.45	1	conseq	truth_condition			No separate treatment
+4.46	1	def	tautology,contradiction,truth_condition			No separate treatment
+4.461	1	claim	tautology,contradiction,sense			No separate treatment
+4.4611	1	conseq	tautology,contradiction,nonsense			No separate treatment
+4.462	1	conseq	tautology,contradiction,picture			No separate treatment
+4.463	1	conseq	truth_condition,logical_space,tautology			No separate treatment
+4.464	1	claim	tautology,contradiction,probability			No separate treatment
+4.465	1	conseq	tautology,logical_product,sense			No separate treatment
+4.466	basis	claim	tautology,contradiction,symbol			No separate treatment
+4.4661	out	elucid	tautology,symbol			No separate treatment
+4.5	2	conseq	general_form,proposition			No separate treatment
+4.51	2	claim	elementary_proposition,proposition			No separate treatment
+4.52	2	claim	elementary_proposition,proposition			No separate treatment
+4.53	basis	claim	general_form,variable			No separate treatment
+5	1	claim	proposition,truth_function,elementary_proposition			No separate treatment
+5.01	1	def	elementary_proposition,truth_argument			No separate treatment
+5.02	out	elucid	argument,index			No separate treatment
+5.1	1	conseq	truth_function,probability			No separate treatment
+5.101	1	notation	truth_function,truth_ground,notation			No separate treatment
+5.11	1	def	consequence,truth_ground			No separate treatment
+5.12	1	def	consequence,truth_ground			No separate treatment
+5.121	1	conseq	consequence,truth_ground			No separate treatment
+5.122	1	conseq	consequence,sense			No separate treatment
+5.123	out	elucid	consequence,world,object			No separate treatment
+5.124	1	conseq	consequence,assertion			No separate treatment
+5.1241	1	conseq	consequence,logical_product,contradiction			No separate treatment
+5.13	1	conseq	consequence,structure			No separate treatment
+5.131	basis	claim	consequence,internal_relation			No separate treatment
+5.1311	out	elucid	consequence,notation,sheffer_stroke			No separate treatment
+5.132	basis	claim	consequence,inference			No separate treatment
+5.133	basis	claim	inference			No separate treatment
+5.134	1	conseq	elementary_proposition,inference,independence			No separate treatment
+5.135	1	conseq	situation,inference,independence			No separate treatment
+5.136	out	claim	causality,inference			No separate treatment
+5.1361	out	claim	causality,inference	Science	fork	A finite binary record admits opposite continuations.
+5.1362	out	out	will,knowledge			No separate treatment
+5.1363	out	elucid	knowledge,truth			No separate treatment
+5.14	1	conseq	consequence			No separate treatment
+5.141	1	conseq	consequence,identity	Showing	mutual_entailment	Mutual entailment characterizes semantic equality.
+5.142	1	conseq	tautology,consequence			No separate treatment
+5.143	1	conseq	tautology,contradiction			No separate treatment
+5.15	3	def	probability,truth_ground			No separate treatment
+5.151	3	conseq	probability,truth_table			No separate treatment
+5.1511	basis	claim	probability			No separate treatment
+5.152	3	conseq	probability,independence,elementary_proposition			No separate treatment
+5.153	basis	claim	probability			No separate treatment
+5.154	out	elucid	probability			No separate treatment
+5.155	out	claim	probability			No separate treatment
+5.156	out	claim	probability,generality			No separate treatment
+5.2	basis	claim	structure,internal_relation			No separate treatment
+5.21	basis	claim	operation,internal_relation			No separate treatment
+5.22	2	def	operation			No separate treatment
+5.23	2	def	operation			No separate treatment
+5.231	basis	claim	operation,formal_property			No separate treatment
+5.232	2	conseq	operation,formal_series			No separate treatment
+5.233	out	claim	operation			No separate treatment
+5.234	2	def	truth_operation,truth_function,elementary_proposition			No separate treatment
+5.2341	2	conseq	truth_function,sense,negation			No separate treatment
+5.24	basis	claim	operation,variable			No separate treatment
+5.241	basis	claim	operation,form			No separate treatment
+5.242	2	conseq	operation,variable			No separate treatment
+5.25	2	conseq	operation,function,sense			No separate treatment
+5.251	2	conseq	operation,function			No separate treatment
+5.252	basis	claim	operation,formal_series	FormSeries	least	Induction requires leastness. See slack for nonunique solutions.
+5.2521	2	def	operation,successive_application			No separate treatment
+5.2522	2	notation	formal_series,operation,notation			No separate treatment
+5.2523	2	conseq	successive_application			No separate treatment
+5.253	2	conseq	operation			No separate treatment
+5.254	2	conseq	operation,negation			No separate treatment
+5.3	2	claim	proposition,truth_operation,elementary_proposition			No separate treatment
+5.31	2	conseq	truth_table,truth_function			No separate treatment
+5.32	2	claim	truth_function,truth_operation,successive_application			No separate treatment
+5.4	2	conseq	logical_constant,logical_object			No separate treatment
+5.41	2	conseq	truth_function,truth_operation			No separate treatment
+5.42	2	conseq	logical_constant,definition			No separate treatment
+5.43	2	conseq	tautology,logic			No separate treatment
+5.44	2	conseq	truth_function,negation			No separate treatment
+5.441	4a	conseq	generality,identity			No separate treatment
+5.442	2	conseq	truth_operation,proposition			No separate treatment
+5.45	out	elucid	primitive_sign,logic			No separate treatment
+5.451	basis	claim	primitive_sign			No separate treatment
+5.452	out	elucid	notation			No separate treatment
+5.453	out	claim	logic,number			No separate treatment
+5.454	out	claim	logic			No separate treatment
+5.4541	out	elucid	logic			No separate treatment
+5.46	2	conseq	logical_constant,general_form			No separate treatment
+5.461	out	elucid	logical_constant			No separate treatment
+5.4611	basis	claim	logical_constant			No separate treatment
+5.47	basis	claim	general_form,elementary_proposition			No separate treatment
+5.471	basis	claim	general_form,proposition			No separate treatment
+5.4711	out	elucid	general_form,world			No separate treatment
+5.472	2	conseq	general_form,primitive_sign			No separate treatment
+5.473	out	claim	logic,sign,nonsense			No separate treatment
+5.4731	out	elucid	logic			No separate treatment
+5.4732	out	claim	sign,sense			No separate treatment
+5.47321	2	conseq	sign,meaning			No separate treatment
+5.4733	out	claim	proposition,sense,meaning,nonsense	Attitudes	malformed	A parse failure blocks the judgement. A design rule.
+5.474	2	conseq	truth_operation,notation			No separate treatment
+5.475	basis	claim	notation,multiplicity			No separate treatment
+5.476	basis	claim	primitive_sign			No separate treatment
+5.5	2	conseq	n_operator,truth_function,successive_application			No separate treatment
+5.501	2	notation	propositional_variable,notation			No separate treatment
+5.502	2	notation	n_operator,notation			No separate treatment
+5.503	basis	claim	n_operator			No separate treatment
+5.51	2	conseq	n_operator,negation			No separate treatment
+5.511	out	elucid	logic,world			No separate treatment
+5.512	2	conseq	negation,notation			No separate treatment
+5.513	2	conseq	logical_product,logical_sum,negation			No separate treatment
+5.514	basis	claim	notation,sense			No separate treatment
+5.515	basis	claim	proposition,logical_sum			No separate treatment
+5.5151	out	claim	negation,negative_fact			No separate treatment
+5.52	4a	notation	n_operator,generality			No separate treatment
+5.521	4a	conseq	generality,truth_function			No separate treatment
+5.522	out	claim	generality			No separate treatment
+5.523	basis	claim	generality			No separate treatment
+5.524	basis	claim	object,elementary_proposition			No separate treatment
+5.525	4a	conseq	modality,tautology,generality			No separate treatment
+5.526	4c	claim	generality,world,description	Renaming	labels_matter	Closed descriptions leave labels open. No categoricity claim up to isomorphism.
+5.5261	out	claim	generality,symbol			No separate treatment
+5.5262	4c	claim	generality,elementary_proposition,world	Renaming	labels_matter	Closed descriptions leave labels open. No categoricity claim up to isomorphism.
+5.53	4b	notation	identity,notation	Identity	correct	Qualified elimination into fresh binding and explicit name reuse. No theory of nonsense follows.
+5.5301	4c	claim	identity	Identity	correct	Qualified elimination into fresh binding and explicit name reuse. No theory of nonsense follows.
+5.5302	4b	conseq	identity			No separate treatment
+5.5303	4c	claim	identity,nonsense	Identity	correct	Qualified elimination into fresh binding and explicit name reuse. No theory of nonsense follows.
+5.531	4b	notation	identity,notation			No separate treatment
+5.532	4c	notation	identity,generality,notation	Identity	correct	Qualified elimination into fresh binding and explicit name reuse. No theory of nonsense follows.
+5.5321	4c	notation	identity,generality,notation	Identity	correct	Qualified elimination into fresh binding and explicit name reuse. No theory of nonsense follows.
+5.533	4c	conseq	identity	Identity	correct	Qualified elimination into fresh binding and explicit name reuse. No theory of nonsense follows.
+5.534	4c	claim	identity,nonsense	Identity	correct	Qualified elimination into fresh binding and explicit name reuse. No theory of nonsense follows.
+5.535	4d	claim	identity,infinity,name	Renaming	infinite_names	Distinct denotations of Nat-indexed names defeat each finite list.
+5.5351	out	elucid	identity,nonsense			No separate treatment
+5.5352	out	elucid	identity,nonsense			No separate treatment
+5.54	2	conseq	proposition,truth_operation,general_form			No separate treatment
+5.541	out	elucid	propositional_attitude	Attitudes	opaque_record	Contrast assent to a particular sign with belief in every accessible world.
+5.542	out	claim	propositional_attitude,fact	Attitudes	opaque_record	Contrast assent to a particular sign with belief in every accessible world.
+5.5421	out	out	subject,soul			No separate treatment
+5.5422	out	claim	judgement,nonsense	Attitudes	malformed	A parse failure blocks the judgement. A design rule.
+5.5423	out	elucid	complex,perception			No separate treatment
+5.55	basis	claim	elementary_proposition,name			No separate treatment
+5.551	out	elucid	logic			No separate treatment
+5.552	out	claim	logic,experience			No separate treatment
+5.5521	out	elucid	logic,world			No separate treatment
+5.553	out	elucid	relation,number			No separate treatment
+5.554	basis	claim	elementary_proposition			No separate treatment
+5.5541	out	elucid	elementary_proposition			No separate treatment
+5.5542	out	elucid	logic			No separate treatment
+5.555	basis	claim	elementary_proposition,logical_form			No separate treatment
+5.556	basis	claim	elementary_proposition			No separate treatment
+5.5561	basis	claim	reality,object,elementary_proposition			No separate treatment
+5.5562	out	claim	elementary_proposition			No separate treatment
+5.5563	out	elucid	language			No separate treatment
+5.557	basis	claim	elementary_proposition,logic,application			No separate treatment
+5.5571	basis	conseq	elementary_proposition			No separate treatment
+5.6	out	out	language,world,subject	Infinite	no_finite_universal	Every pair can be separated but one infinite conjunction is undefinable.
+5.61	out	claim	logic,world	Infinite	no_finite_universal	Every pair can be separated but one infinite conjunction is undefinable.
+5.62	out	out	solipsism,say_show	Perspective	coincidence	Compare a hidden state with its presentation as a stream.
+5.621	out	out	world,life	Perspective	coincidence	Compare a hidden state with its presentation as a stream.
+5.63	out	out	subject,world	Perspective	coincidence	Compare a hidden state with its presentation as a stream.
+5.631	out	out	subject	Perspective	no_subject	A hidden coordinate is not recoverable in a specified model.
+5.632	out	out	subject,world	Perspective	no_subject	A hidden coordinate is not recoverable in a specified model.
+5.633	out	out	subject	Perspective	no_subject	A hidden coordinate is not recoverable in a specified model.
+5.6331	out	elucid	subject	Perspective	no_subject	A hidden coordinate is not recoverable in a specified model.
+5.634	1	claim	experience,a_priori			No separate treatment
+5.64	out	out	solipsism,realism	Perspective	coincidence	Compare a hidden state with its presentation as a stream.
+5.641	out	out	subject	Perspective	no_subject	A hidden coordinate is not recoverable in a specified model.
+6	2	notation	general_form,n_operator,notation			No separate treatment
+6.001	2	claim	n_operator,successive_application,elementary_proposition			No separate treatment
+6.002	2	conseq	operation,general_form			No separate treatment
+6.01	2	notation	operation,n_operator,notation			No separate treatment
+6.02	2	notation	number,operation,notation	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.021	2	def	number,operation			No separate treatment
+6.022	basis	claim	number,formal_concept	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.03	2	notation	number,notation			No separate treatment
+6.031	out	claim	class,mathematics			No separate treatment
+6.1	2	def	tautology,logic			No separate treatment
+6.11	2	conseq	tautology,logic,sense			No separate treatment
+6.111	out	elucid	logic,truth			No separate treatment
+6.112	basis	claim	logic			No separate treatment
+6.113	2	conseq	logic,tautology,truth			No separate treatment
+6.12	basis	claim	tautology,logical_form			No separate treatment
+6.1201	2	conseq	tautology,contradiction,consequence			No separate treatment
+6.1202	2	conseq	contradiction,tautology			No separate treatment
+6.1203	2	notation	tautology,notation			No separate treatment
+6.121	2	conseq	tautology,logical_property			No separate treatment
+6.122	2	conseq	logical_property,notation			No separate treatment
+6.1221	2	conseq	consequence,tautology			No separate treatment
+6.1222	2	conseq	logic,experience			No separate treatment
+6.1223	out	elucid	logic			No separate treatment
+6.1224	out	elucid	logic			No separate treatment
+6.123	basis	claim	logic			No separate treatment
+6.1231	4a	conseq	logic,generality			No separate treatment
+6.1232	out	claim	logic,generality			No separate treatment
+6.1233	out	elucid	logic			No separate treatment
+6.124	basis	claim	logic,tautology,world			No separate treatment
+6.125	2	conseq	logic,tautology			No separate treatment
+6.1251	2	conseq	logic			No separate treatment
+6.126	2	conseq	logic,proof,tautology			No separate treatment
+6.1261	basis	claim	logic,proof			No separate treatment
+6.1262	basis	claim	proof,tautology			No separate treatment
+6.1263	basis	claim	proof,logic			No separate treatment
+6.1264	2	conseq	proof,modus_ponens			No separate treatment
+6.1265	basis	claim	logic,proof			No separate treatment
+6.127	2	conseq	logic,tautology			No separate treatment
+6.1271	out	elucid	logic			No separate treatment
+6.13	out	out	logic,world			No separate treatment
+6.2	out	claim	mathematics,equation	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.21	out	claim	mathematics,thought	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.211	out	elucid	mathematics			No separate treatment
+6.22	out	claim	mathematics,logic	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.23	out	claim	equation,substitution	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.231	out	elucid	equation	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.232	out	claim	equation,sense,meaning	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.2321	out	claim	proof,mathematics			No separate treatment
+6.2322	out	claim	equation,meaning			No separate treatment
+6.2323	out	elucid	equation			No separate treatment
+6.233	out	claim	mathematics,intuition			No separate treatment
+6.2331	out	claim	mathematics,calculation	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.234	out	claim	mathematics,logic			No separate treatment
+6.2341	out	claim	mathematics,equation			No separate treatment
+6.24	out	claim	mathematics,equation,substitution	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.241	2	conseq	number,operation,notation	Arithmetic	equations	Equality of normal numerals is equality of all interpretations by iteration.
+6.3	out	claim	logic,regularity	Science	law	Conditional uniqueness with an explicit deterministic law.
+6.31	out	claim	induction,logic	Science	fork	A finite binary record admits opposite continuations.
+6.32	out	claim	causality,law	Science	law	Conditional uniqueness with an explicit deterministic law.
+6.321	out	elucid	causality,law			No separate treatment
+6.3211	out	elucid	law			No separate treatment
+6.33	out	claim	law,logical_form	Science	law	Conditional uniqueness with an explicit deterministic law.
+6.34	out	claim	law,science			No separate treatment
+6.341	out	elucid	science,description			No separate treatment
+6.342	out	elucid	science,description,logic			No separate treatment
+6.343	out	claim	science	Science	law	Conditional uniqueness with an explicit deterministic law.
+6.3431	out	claim	science,object			No separate treatment
+6.3432	out	claim	science,generality			No separate treatment
+6.35	out	elucid	science,geometry			No separate treatment
+6.36	out	claim	causality,law	Science	law	Conditional uniqueness with an explicit deterministic law.
+6.361	out	elucid	law			No separate treatment
+6.3611	out	elucid	time,description			No separate treatment
+6.36111	out	elucid	space			No separate treatment
+6.362	out	claim	causality,description			No separate treatment
+6.363	out	claim	induction	Science	fork	A finite binary record admits opposite continuations.
+6.3631	out	claim	induction	Science	fork	A finite binary record admits opposite continuations.
+6.36311	out	elucid	induction	Science	fork	A finite binary record admits opposite continuations.
+6.37	2	claim	necessity,causality	Science	fork	A finite binary record admits opposite continuations.
+6.371	out	elucid	law,science			No separate treatment
+6.372	out	elucid	law			No separate treatment
+6.373	out	out	will,world			No separate treatment
+6.374	out	out	will,world			No separate treatment
+6.375	2	claim	necessity,impossibility			No separate treatment
+6.3751	3	claim	colour,elementary_proposition,contradiction,independence			No separate treatment
+6.4	out	out	value,proposition	Value	tradeoff	Outcome facts alone leave a comparison undecided despite strict monotonicity.
+6.41	out	out	value,world	Value	tradeoff	Outcome facts alone leave a comparison undecided despite strict monotonicity.
+6.42	out	out	ethics,proposition	Value	tradeoff	Outcome facts alone leave a comparison undecided despite strict monotonicity.
+6.421	out	out	ethics	Value	tradeoff	Outcome facts alone leave a comparison undecided despite strict monotonicity.
+6.422	out	out	ethics			No separate treatment
+6.423	out	out	will,ethics			No separate treatment
+6.43	out	out	will,world	Value	tradeoff	Outcome facts alone leave a comparison undecided despite strict monotonicity.
+6.431	out	out	death,world	Life	boundary	An open endpoint lies outside its observation indices by construction.
+6.4311	out	out	death	Life	boundary	An open endpoint lies outside its observation indices by construction.
+6.4312	out	out	death,soul			No separate treatment
+6.432	out	out	god,world			No separate treatment
+6.4321	out	out	fact			No separate treatment
+6.44	out	out	mystical,world	Mystical	presupposition	Pointed evaluation presupposes existence.
+6.45	out	out	mystical,world	Mystical	horizon	Local truth does not determine the possibility horizon.
+6.5	out	claim	question,answer	Elucidation	witnesses	Model a live yes/no question by two witnesses.
+6.51	out	claim	scepticism,question	Elucidation	witnesses	Model a live yes/no question by two witnesses.
+6.52	out	out	life,science			No separate treatment
+6.521	out	out	life	Elucidation	witnesses	Model a live yes/no question by two witnesses.
+6.522	out	out	mystical,say_show	Mystical	horizon	Local truth does not determine the possibility horizon.
+6.53	out	elucid	philosophy,method	Ladder	throw_away_the_ladder	Temporary lemmas erase and settled questions drop out without loss of discrimination.
+6.54	out	elucid	philosophy,nonsense	Ladder	throw_away_the_ladder	Temporary lemmas erase and settled questions drop out without loss of discrimination.
+7	out	out	say_show	Silence	silence	Only abstention is certified exactly when the requested predicate is undefinable.
