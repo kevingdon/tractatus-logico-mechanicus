@@ -5,7 +5,7 @@
 *Whereof one cannot speak, thereof one must provide a counterexample.*
 
 A Lean 4 companion to Wittgenstein’s *Tractatus Logico-Philosophicus*.
-The joke is optional. The proofs have to compile.
+Yes, it's slop.
 
 **18 modules · 59 named theorems · 88 passage links**
 
